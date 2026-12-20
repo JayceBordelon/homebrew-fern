@@ -5,23 +5,23 @@ class Fern < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/JayceBordelon/fern/releases/download/v1.7.1/fern-darwin-arm64.tar.gz"
-      sha256 "e0f56b25de390158624dd8ddffb1a7b3a8c65d10bfffaed9178854178e5e41e2"
+      url "https://github.com/JayceBordelon/fern/releases/download/v1.7.2/fern-darwin-arm64.tar.gz"
+      sha256 "ccc267d10262260a22acd0ceb0e892a732f36e6465048ff52ca4446ba41b1b38"
     end
     on_intel do
-      url "https://github.com/JayceBordelon/fern/releases/download/v1.7.1/fern-darwin-x64.tar.gz"
-      sha256 "c76999d38cfd2ac54c8a7d773e0d15debd2f47a325e555660448623d2ef22c74"
+      url "https://github.com/JayceBordelon/fern/releases/download/v1.7.2/fern-darwin-x64.tar.gz"
+      sha256 "d19f26f5c67c32c400b87b5252a933d20afcfcf12be5d145cb2ac3ba243b8967"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/JayceBordelon/fern/releases/download/v1.7.1/fern-linux-arm64.tar.gz"
-      sha256 "6a1f03ab387c8ea4b7b3f1a9b2f75f1d8dae317864a1999843a6570d2c9602d0"
+      url "https://github.com/JayceBordelon/fern/releases/download/v1.7.2/fern-linux-arm64.tar.gz"
+      sha256 "1db5dff42790e27538c35d84ee881a8929b7e1ce6452d3ccd79b973fd18773b8"
     end
     on_intel do
-      url "https://github.com/JayceBordelon/fern/releases/download/v1.7.1/fern-linux-x64.tar.gz"
-      sha256 "283bb8021c6f74e999cb7093d9e50a50d0e4ad845e301fb27493ae033162e801"
+      url "https://github.com/JayceBordelon/fern/releases/download/v1.7.2/fern-linux-x64.tar.gz"
+      sha256 "ee7497b6b14d29986f2dd5f1fb03d12eeddea08cc30a7ec1934c810941da2ac5"
     end
   end
 
