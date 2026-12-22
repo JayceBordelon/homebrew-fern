@@ -1,27 +1,27 @@
 class Fern < Formula
-  desc "Terminal garden for coding agents"
+  desc "Run Claude Code, Codex and Antigravity workers from the terminal"
   homepage "https://fern-agent.com"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/JayceBordelon/fern/releases/download/v1.0.0/fern-darwin-arm64.tar.gz"
-      sha256 "d42961a5147528f732b83992bd088b82621480f71469250befe503008573b346"
+      url "https://github.com/JayceBordelon/fern/releases/download/v1.0.1/fern-darwin-arm64.tar.gz"
+      sha256 "c8ebd5f34d8c540bdfd660e6e4a8b3a31e0357f549fd92a0d0d94251cc4d8eaa"
     end
     on_intel do
-      url "https://github.com/JayceBordelon/fern/releases/download/v1.0.0/fern-darwin-x64.tar.gz"
-      sha256 "dfefa30cf472d69cbda08ee9fe707896d7d82ba3c59ef4cbc01cf1f6339bea18"
+      url "https://github.com/JayceBordelon/fern/releases/download/v1.0.1/fern-darwin-x64.tar.gz"
+      sha256 "b617d1ce6b12e9156ec224fdb40fd36e286b2fb229612813c044e7d869b42137"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/JayceBordelon/fern/releases/download/v1.0.0/fern-linux-arm64.tar.gz"
-      sha256 "3c7fd43347f38dcbceefc0f657c80cd2f45e753be0ba37d0335fca5dbf0e1ea4"
+      url "https://github.com/JayceBordelon/fern/releases/download/v1.0.1/fern-linux-arm64.tar.gz"
+      sha256 "fad5c263927dcfa33bc09f7902769a9791e4bc5990d1953b88b52479ce2896de"
     end
     on_intel do
-      url "https://github.com/JayceBordelon/fern/releases/download/v1.0.0/fern-linux-x64.tar.gz"
-      sha256 "abe1109e05a1f8c787e2a8c6582a9a06ae66a2083fb455430f2502abdc5b7df0"
+      url "https://github.com/JayceBordelon/fern/releases/download/v1.0.1/fern-linux-x64.tar.gz"
+      sha256 "f1f9991b233fa07a0ad83db794a64ad4b6fb6765e3da3a96b1fdd84ede8d5a64"
     end
   end
 
